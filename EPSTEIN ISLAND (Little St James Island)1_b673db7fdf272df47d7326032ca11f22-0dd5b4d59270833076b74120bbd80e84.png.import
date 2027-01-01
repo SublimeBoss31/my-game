@@ -1,0 +1,44 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://yh7qploso56g"
+path.s3tc="res://.godot/imported/EPSTEIN ISLAND (Little St James Island)1_b673db7fdf272df47d7326032ca11f22-0dd5b4d59270833076b74120bbd80e84.png-0652c54ffb59fe9982df7550076f5766.s3tc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "e46b8944079f990e8b1f0291295659a4"
+}
+
+[deps]
+
+source_file="res://EPSTEIN ISLAND (Little St James Island)1_b673db7fdf272df47d7326032ca11f22-0dd5b4d59270833076b74120bbd80e84.png"
+dest_files=["res://.godot/imported/EPSTEIN ISLAND (Little St James Island)1_b673db7fdf272df47d7326032ca11f22-0dd5b4d59270833076b74120bbd80e84.png-0652c54ffb59fe9982df7550076f5766.s3tc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/uastc_level=0
+compress/rdo_quality_loss=0.0
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=8
+roughness/src_normal="res://EPSTEIN ISLAND (Little St James Island)1_93c886ce4773e11162f6a4ce4893507e.jpg"
+process/channel_remap/red=0
+process/channel_remap/green=1
+process/channel_remap/blue=2
+process/channel_remap/alpha=3
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=0

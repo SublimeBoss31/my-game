@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://mgp02mkor0at"]
+
+[ext_resource type="Script" uid="uid://82l1c27xikiy" path="res://character_body_3d.gd" id="1_a202f"]
+[ext_resource type="PackedScene" uid="uid://dfatdoqwa1sua" path="res://characterMedium.fbx" id="2_noarx"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_noarx"]
+
+[node name="char_and_camera" type="Node3D" unique_id=71177118]
+
+[node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=2007002117]
+up_direction = Vector3(1, 0, 0)
+script = ExtResource("1_a202f")
+
+[node name="characterMedium" parent="CharacterBody3D" unique_id=1323902110 instance=ExtResource("2_noarx")]
+transform = Transform3D(0.54, 0, 0, 0, 0.54, 0, 0, 0, 0.54, -20.242659, -1.0002778, -8.32711)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=1412557291]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.190548, 0, -8.385757)
+shape = SubResource("CapsuleShape3D_noarx")
+debug_color = Color(0.52075034, 0.4422609, 0.9421733, 0.41960785)
+
+[node name="Camera3D" type="Camera3D" parent="CharacterBody3D" unique_id=1471953976]
+transform = Transform3D(0.7071068, -0.40860704, 0.5770964, 0, 0.8161376, 0.5778576, -0.7071068, -0.40860704, 0.5770964, 0, 19.98825, 10.916569)
+current = true
+fov = 34.8

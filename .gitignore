@@ -1,0 +1,9 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+/build/
+*.keystore
+*.jks
+
+.DS_Store
+*.blend1
